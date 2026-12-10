@@ -7,6 +7,7 @@
 # mkdir's if in new system
 mkdir -p ~/.vim/colors/
 mkdir -p ~/.config/nvim/
+mkdir -p ~/.claude/
 
 # First copy local files over if they're newer
 cp -u ~/.gitconfig ./configs/.gitconfig
@@ -25,6 +26,7 @@ cp -u ~/.alacritty.toml ./configs/.alacritty.toml
 cp -u  ~/.config/nvim/init.lua configs/nvim/init.lua
 # Neovim has a tree of Lua files for config
 cp -ur ~/.config/nvim/lua/ configs/nvim/
+cp -u ~/.claude/settings.json ./configs/claude/settings.json
 
 # Then copy remote files over if they're newer
 cp -u ./configs/.gitconfig ~/.gitconfig
@@ -43,3 +45,4 @@ cp -u ./configs/.alacritty.toml ~/.alacritty.toml
 cp -u ./configs/nvim/init.lua ~/.config/nvim/init.lua
 # Neovim has a tree of Lua files for config
 cp -ur ./configs/nvim/lua/ ~/.config/nvim/
+cp -u ./configs/claude/settings.json ~/.claude/settings.json
